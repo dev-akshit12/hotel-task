@@ -1,2 +1,5 @@
 __pycache__/
 .env
+hotel.log
+hotel_state.json
+hotel_state.json.tmp

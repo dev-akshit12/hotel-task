@@ -40,7 +40,7 @@ Mac or Linux: use `export NAME="value"` and `python3 hotel.py`.
 
 `ANTHROPIC_API_KEY` is optional. Start a hotel day, and the program begins by itself. If it stops during a day, run the same command again.
 
-Useful commands while it runs: `state`, `block 401 402`, `unblock 401`, `cleaners 1`, `fix 203`, `assign B12 104`. The full list is at the top of `hotel.py`.
+Useful commands while it runs: `state`, `block 401 402`, `unblock 401`, `cleaners 1`, `fix 203`, `assign B12 104`.
 
 ## Result of the final run
 
